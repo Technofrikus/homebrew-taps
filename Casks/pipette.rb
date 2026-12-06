@@ -1,6 +1,6 @@
 cask "pipette" do
-  version "0.5.1"
-    sha256 "1cb56e4222c99215d4096137b80dbfc2c1610aba36373d4be22e4bb7d12c11ac"
+  version "0.6.0"
+    sha256 "434ca1170b573c6955e9cdf0b03bab77da45b9beb3183acc87da4c07c15e2954"
 
   url "https://github.com/darakuneko/pipette-desktop/releases/download/v#{version}/Pipette-mac-arm64.dmg"
   name "Pipette"
